@@ -1,0 +1,4 @@
+1. Fetch the live chart page automatically using an agent.
+2. Parse the line or bar chart SVG/DOM to retrieve the exact revenue for all 12 dates.
+3. Format the JSON as: `{"assignment":"<ID>", "values": {"D01": <val>, ...}}`.
+4. Commit `report.json`, `README.md`, and `extract.txt` to the public GitHub repository and submit the permalink.
